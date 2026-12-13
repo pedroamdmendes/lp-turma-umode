@@ -1,0 +1,857 @@
+<!doctype html>
+<!-- umode-ds-v1 -->
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trilha Líder de Contexto · turma de janeiro · uMode</title>
+<meta name="description" content="Três meses para trabalhar com a IA todo dia: um dia de imersão presencial em São Paulo em 23/01, onze encontros ao vivo, dez vagas e 1 ano de BrainHub. Turma de janeiro de 2027.">
+<meta property="og:title" content="Trilha Líder de Contexto · turma de janeiro · uMode">
+<meta property="og:description" content="Três meses para montar o seu brain e colocar agentes trabalhando no seu dia a dia. Dez vagas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
+<style>
+/* umode-ds-v1 — tokens canônicos uMode. Espelho de UmodeApp/umode-ui (src/assets/styles/theme.css).
+   Cor sempre por papel: rgb(var(--color-surface) / <alpha>). Nunca hex, rgb() ou hsl() cru. Não editar valores. */
+:root, :root[data-theme='light']{
+  color-scheme: light;
+  --color-canvas:246 246 246; --color-canvas-subtle:240 240 240;
+  --color-surface:255 255 255; --color-surface-raised:255 255 255; --color-surface-sunken:241 241 241;
+  --color-foreground:26 26 26; --color-foreground-muted:69 69 69; --color-foreground-subtle:98 98 98; --color-foreground-faint:126 126 126;
+  --color-border:228 228 228; --color-border-subtle:238 238 238; --color-border-emphasis:212 212 212;
+  --color-primary:151 59 235; --color-primary-fg:255 255 255; --color-primary-soft:241 231 253; --color-primary-emphasis:106 36 175; --color-primary-border:213 184 246;
+  --color-secondary:14 124 134; --color-accent:195 58 146;
+  --color-success:15 125 72; --color-warning:161 96 0; --color-danger:210 45 66;
+  --color-ring:151 59 235;
+  --shadow-sm:0 1px 3px 0 rgb(18 18 18 / .07), 0 1px 2px -1px rgb(18 18 18 / .06);
+  --shadow-md:0 4px 10px -2px rgb(18 18 18 / .09), 0 2px 4px -2px rgb(18 18 18 / .05);
+  --shadow-focus:0 0 0 3px rgb(var(--color-ring) / .28);
+  --font-sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+  --font-mono:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;
+}
+:root[data-theme='dark']{
+  color-scheme: dark;
+  --color-canvas:10 10 10; --color-canvas-subtle:15 15 15;
+  --color-surface:21 21 21; --color-surface-raised:26 26 26; --color-surface-sunken:3 3 3;
+  --color-foreground:237 237 237; --color-foreground-muted:194 194 194; --color-foreground-subtle:151 151 151; --color-foreground-faint:121 121 121;
+  --color-border:43 43 43; --color-border-subtle:31 31 31; --color-border-emphasis:59 59 59;
+  --color-primary:140 63 214; --color-primary-fg:255 255 255; --color-primary-soft:43 26 70; --color-primary-emphasis:199 155 250; --color-primary-border:74 45 115;
+  --color-secondary:44 185 198; --color-accent:238 107 184;
+  --color-success:52 199 126; --color-warning:232 163 58; --color-danger:242 96 116;
+  --color-ring:180 124 245;
+  --shadow-sm:0 1px 3px 0 rgb(0 0 0 / .6), 0 1px 2px -1px rgb(0 0 0 / .5);
+  --shadow-md:0 4px 12px -2px rgb(0 0 0 / .66), inset 0 1px 0 0 rgb(255 255 255 / .04);
+  --shadow-focus:0 0 0 3px rgb(var(--color-ring) / .42);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme]){
+    color-scheme: dark;
+    --color-canvas:10 10 10; --color-canvas-subtle:15 15 15;
+    --color-surface:21 21 21; --color-surface-raised:26 26 26; --color-surface-sunken:3 3 3;
+    --color-foreground:237 237 237; --color-foreground-muted:194 194 194; --color-foreground-subtle:151 151 151; --color-foreground-faint:121 121 121;
+    --color-border:43 43 43; --color-border-subtle:31 31 31; --color-border-emphasis:59 59 59;
+    --color-primary:140 63 214; --color-primary-fg:255 255 255; --color-primary-soft:43 26 70; --color-primary-emphasis:199 155 250; --color-primary-border:74 45 115;
+    --color-secondary:44 185 198; --color-accent:238 107 184;
+    --color-success:52 199 126; --color-warning:232 163 58; --color-danger:242 96 116;
+    --color-ring:180 124 245;
+    --shadow-sm:0 1px 3px 0 rgb(0 0 0 / .6), 0 1px 2px -1px rgb(0 0 0 / .5);
+    --shadow-md:0 4px 12px -2px rgb(0 0 0 / .66), inset 0 1px 0 0 rgb(255 255 255 / .04);
+    --shadow-focus:0 0 0 3px rgb(var(--color-ring) / .42);
+  }
+}
+body{background:rgb(var(--color-canvas));color:rgb(var(--color-foreground));font-family:var(--font-sans)}
+h1,h2,h3,h4{font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+code,pre,.tabular{font-family:var(--font-mono)}
+:focus-visible{outline:none;box-shadow:var(--shadow-focus)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{position:relative;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased;background:rgb(var(--color-canvas));color:rgb(var(--color-foreground))}
+.fundo{position:absolute;left:0;top:0;width:100%;height:1400px;overflow:hidden;z-index:0;pointer-events:none}
+.luz{position:absolute;inset:-20%;background:radial-gradient(40% 35% at 80% 10%,rgb(var(--color-primary) / .55),transparent 70%),radial-gradient(35% 30% at 10% 90%,rgb(var(--color-accent) / .18),transparent 70%);animation:respira 9s ease-in-out infinite alternate}
+@keyframes respira{from{transform:none}to{transform:translate(-3%,2%) scale(1.08)}}
+.grafo{position:absolute;right:-260px;top:-140px;width:1000px;max-width:none;opacity:.45;-webkit-mask-image:radial-gradient(closest-side,#000 50%,transparent 100%);mask-image:radial-gradient(closest-side,#000 50%,transparent 100%);animation:gira 60s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.pg{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:18px 20px 40px}
+
+/* tipografia base */
+.olho{font-size:12px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:rgb(var(--color-primary-emphasis))}
+.rosa{color:rgb(var(--color-accent))}.roxo{color:rgb(var(--color-primary-emphasis))}
+.h2{font-size:clamp(32px,4.6vw,60px);font-weight:900;letter-spacing:-.045em;line-height:1;margin-top:16px;max-width:980px}
+.h2.big{font-size:clamp(40px,5vw,72px)}
+.h2.med{font-size:clamp(28px,3.4vw,44px)}
+.sub{font-size:18px;line-height:1.55;color:rgb(var(--color-foreground-muted));margin-top:18px;max-width:720px}
+.sub-l{display:block;font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:rgb(var(--color-foreground-subtle));margin-top:20px}
+.mini{display:block;font-size:13px;color:rgb(var(--color-foreground-faint));text-align:center;margin-top:10px}
+.bloco{margin-top:140px}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+
+/* botões */
+button,.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:inherit;font-size:19px;font-weight:900;padding:18px 28px;border-radius:14px;border:0;cursor:pointer;text-decoration:none;
+  color:rgb(var(--color-primary-fg));background:linear-gradient(100deg,rgb(var(--color-primary)),rgb(var(--color-accent)),rgb(var(--color-primary)));background-size:200% 100%;
+  animation:brilho 4s linear infinite;box-shadow:0 14px 40px -10px rgb(var(--color-accent) / .7);transition:transform .15s}
+button:hover,.cta:hover{transform:translateY(-2px)}button:active{transform:scale(.98)}button:disabled{opacity:.6;cursor:wait}
+@keyframes brilho{to{background-position:-200% 0}}
+.bloco>.cta,.deps-bloco>.cta{margin-top:40px}
+.cta.centro{display:flex;width:max-content;margin:36px auto 0}
+.seta{display:inline-block;animation:empurra 1.2s ease-in-out infinite}
+@keyframes empurra{50%{transform:translateX(5px)}}
+
+/* topo */
+.topo{display:flex;align-items:center;gap:14px}
+.topo .logo{height:24px;width:auto;color:rgb(var(--color-foreground))}
+.vivo{margin-left:auto;display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border-radius:30px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:rgb(var(--color-foreground) / .08);border:1px solid rgb(var(--color-foreground) / .16)}
+.vivo i,.quando i,.vagas i{width:9px;height:9px;border-radius:50%;flex-shrink:0;background:rgb(var(--color-accent));animation:pulsa 1.4s ease-out infinite}
+@keyframes pulsa{0%{box-shadow:0 0 0 0 rgb(var(--color-accent) / .7)}100%{box-shadow:0 0 0 12px rgb(var(--color-accent) / 0)}}
+.topo-cta{font-size:14px;font-weight:800;padding:10px 16px;border-radius:30px;text-decoration:none;color:rgb(var(--color-primary-fg));background:rgb(var(--color-primary))}
+
+/* S1 abertura */
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,420px);gap:56px;margin-top:56px;align-items:start}
+h1{font-size:clamp(42px,5.4vw,80px);line-height:.95;font-weight:900;letter-spacing:-.05em;margin-top:16px;animation:sobe .9s cubic-bezier(.2,.7,.2,1) both}
+h1 .grad{background:linear-gradient(90deg,rgb(var(--color-primary-emphasis)),rgb(var(--color-accent)),rgb(var(--color-primary-emphasis)));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:brilho 5s linear 1s infinite}
+h1 em{font-style:normal;color:rgb(var(--color-accent))}
+@keyframes sobe{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.apoio{font-size:18px;line-height:1.55;color:rgb(var(--color-foreground-muted));margin-top:22px;max-width:620px}
+.zap{margin-top:26px;max-width:520px}
+.zap-rot{display:block;font-size:12px;font-weight:700;color:rgb(var(--color-foreground-subtle));margin-bottom:8px}
+.zap-bolha{position:relative;display:block;padding:14px 16px 26px;border-radius:4px 16px 16px 16px;font-size:16px;line-height:1.45;background:rgb(var(--color-surface-raised));border:1px solid rgb(var(--color-primary-border));box-shadow:0 20px 50px -20px rgb(var(--color-primary) / .7);min-height:56px}
+.zap-bolha small{position:absolute;right:12px;bottom:6px;font-size:11px;color:rgb(var(--color-foreground-faint))}
+.zap-bolha small b{color:rgb(var(--color-secondary))}
+.zap-txt{opacity:0;animation:aparece .4s ease 1.6s forwards}
+.digita{position:absolute;left:16px;top:20px;display:flex;gap:5px;animation:some 0s linear 1.6s forwards}
+.digita i{width:7px;height:7px;border-radius:50%;background:rgb(var(--color-foreground-subtle));animation:pula 1s ease-in-out infinite}
+.digita i:nth-child(2){animation-delay:.15s}.digita i:nth-child(3){animation-delay:.3s}
+@keyframes pula{50%{transform:translateY(-4px);opacity:.5}}
+@keyframes aparece{to{opacity:1}}@keyframes some{to{visibility:hidden}}
+.fatos{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:30px;border-top:1px solid rgb(var(--color-foreground) / .16);max-width:640px}
+.fatos li{padding:14px 14px 0 0}.fatos li+li{padding-left:14px;border-left:1px solid rgb(var(--color-foreground) / .16)}
+.fatos b{display:block;font-size:44px;font-weight:900;letter-spacing:-.06em;line-height:.9;color:rgb(var(--color-accent));font-variant-numeric:tabular-nums}
+.fatos span{display:block;font-size:13px;line-height:1.35;color:rgb(var(--color-foreground-subtle));margin-top:8px}
+.quando{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:15px;font-weight:700;color:rgb(var(--color-foreground-muted))}
+.caixa{position:sticky;top:20px;padding:28px 26px;border-radius:20px;background:rgb(var(--color-surface-raised) / .94);backdrop-filter:blur(8px);border:1px solid rgb(var(--color-primary-border));box-shadow:0 0 0 1px rgb(var(--color-primary) / .2),0 30px 80px -20px rgb(var(--color-primary) / .55);animation:sobe .9s cubic-bezier(.2,.7,.2,1) .3s both}
+.caixa h2{font-size:32px;font-weight:900;letter-spacing:-.035em;line-height:1;margin-top:10px}
+.caixa-apoio{font-size:14px;line-height:1.45;color:rgb(var(--color-foreground-subtle));margin-top:10px}
+form{display:flex;flex-direction:column;gap:14px;margin-top:18px}
+label{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:700;color:rgb(var(--color-foreground-muted))}
+input{font:inherit;font-size:17px;font-weight:500;padding:14px 16px;border-radius:12px;color:rgb(var(--color-foreground));background:rgb(var(--color-surface-sunken));border:1px solid rgb(var(--color-border-emphasis));transition:border-color .2s,box-shadow .2s}
+input:focus{outline:none;border-color:rgb(var(--color-primary-emphasis));box-shadow:var(--shadow-focus)}
+.ok{flex-direction:row;align-items:center;gap:10px;font-weight:500;font-size:13px;color:rgb(var(--color-foreground-subtle))}
+.ok input{accent-color:rgb(var(--color-primary));padding:0;width:16px;height:16px}
+.isca{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.erro{display:none;font-size:14px;font-weight:600;color:rgb(var(--color-danger))}.erro.on{display:block}
+form button{width:100%}
+.recebido{display:none}.recebido.on{display:block}
+
+/* S2 faixa de prova */
+.faixa-prova{margin-top:90px;padding:40px;border-radius:24px;background:rgb(var(--color-surface) / .8);border:1px solid rgb(var(--color-border-emphasis))}
+.fp-num{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:22px}
+.fp-num b{display:block;font-size:clamp(40px,4.6vw,64px);font-weight:900;letter-spacing:-.06em;line-height:.9;color:rgb(var(--color-foreground));font-variant-numeric:tabular-nums}
+.fp-num li:nth-child(odd) b{color:rgb(var(--color-accent))}
+.fp-num li>span{display:block;font-size:14px;line-height:1.4;color:rgb(var(--color-foreground-subtle));margin-top:10px}
+
+/* depoimentos */
+.dep{position:relative;padding:28px 26px 22px;border-radius:18px;background:rgb(var(--color-surface-raised) / .9);border:1px solid rgb(var(--color-border-emphasis))}
+.dep::before{content:'“';position:absolute;top:-6px;left:18px;font-size:80px;font-weight:900;line-height:1;color:rgb(var(--color-accent))}
+.dep blockquote{font-size:18px;line-height:1.5;font-weight:500;padding-top:18px}
+.dep figcaption{margin-top:16px;padding-left:12px;border-left:3px solid rgb(var(--color-primary));font-size:13px;font-weight:700;color:rgb(var(--color-foreground-subtle))}
+.dep-largo{margin-top:30px;background:none;border:0;border-top:1px solid rgb(var(--color-foreground) / .12);border-radius:0;padding:34px 0 0 70px}
+.dep-largo::before{top:22px;left:0;font-size:96px}
+.dep-largo blockquote{font-size:clamp(20px,2.2vw,28px);font-weight:700;letter-spacing:-.02em;padding-top:0;max-width:900px}
+.dep-mini{padding:22px 20px 18px;margin-top:16px}.dep-mini::before{font-size:60px;top:-4px}
+.dep-mini blockquote{font-size:16px;padding-top:12px}
+.deps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px;align-items:start}
+.deps .dep:nth-child(2){margin-top:30px}
+
+/* S3 dores */
+.dores{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.dores article{display:flex;flex-direction:column;gap:14px;padding:26px 24px;border-radius:18px;background:rgb(var(--color-surface-raised) / .85);border:1px solid rgb(var(--color-border-emphasis))}
+.tema{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:rgb(var(--color-accent))}
+.dores q,.obj q{display:block;font-size:18px;line-height:1.45;font-weight:600;quotes:'“' '”'}
+.dores p{margin-top:auto;padding-top:14px;border-top:1px solid rgb(var(--color-foreground) / .12);font-size:15px;line-height:1.5;color:rgb(var(--color-primary-emphasis))}
+.dores p b{font-weight:800}
+.fecho-dor{font-size:clamp(22px,2.4vw,28px);line-height:1.35;font-weight:800;letter-spacing:-.02em;margin-top:48px;max-width:820px}
+.fecho-dor.centro,.fecho-centro{margin-left:auto;margin-right:auto;text-align:center}
+.fecho-centro{font-size:22px;font-weight:800;line-height:1.4;max-width:780px;margin-top:56px;color:rgb(var(--color-foreground))}
+
+/* S4 custo */
+.custo .h2{font-size:clamp(30px,3.6vw,48px)}
+.custo{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.gigante-n{display:flex;align-items:flex-end;gap:18px;margin-top:28px}
+.gigante-n b{font-size:clamp(90px,11vw,150px);font-weight:900;letter-spacing:-.07em;line-height:.8;background:linear-gradient(160deg,rgb(var(--color-primary-emphasis)),rgb(var(--color-accent)));-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.gigante-n span{font-size:15px;line-height:1.4;font-weight:700;color:rgb(var(--color-foreground-subtle));max-width:220px;padding-bottom:8px}
+.chat-vs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cv{border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px;border:1px solid rgb(var(--color-border-emphasis));background:rgb(var(--color-surface-raised) / .85)}
+.cv.antes{opacity:.6}
+.cv.agora{border-color:rgb(var(--color-primary-border));box-shadow:0 30px 80px -30px rgb(var(--color-primary) / .6)}
+.etq{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:rgb(var(--color-foreground-subtle))}
+.agora .etq{color:rgb(var(--color-accent))}
+.bolha{font-size:15px;line-height:1.45;padding:12px 14px;border-radius:14px;max-width:94%}
+.bolha.eu{align-self:flex-end;background:rgb(var(--color-primary));color:rgb(var(--color-primary-fg));border-bottom-right-radius:4px}
+.bolha.ia{background:rgb(var(--color-surface-sunken));border:1px solid rgb(var(--color-border));border-bottom-left-radius:4px}
+.ok-v{color:rgb(var(--color-success));font-weight:900}
+.cv b{font-size:18px;font-weight:900;margin-top:auto;padding-top:8px}
+.citacao{margin-top:70px;padding-top:40px;border-top:1px solid rgb(var(--color-foreground) / .12)}
+.citacao blockquote{font-size:clamp(26px,3.4vw,46px);font-weight:900;letter-spacing:-.035em;line-height:1.1;max-width:1000px}
+.citacao blockquote::before{content:'“';color:rgb(var(--color-accent))}.citacao blockquote::after{content:'”';color:rgb(var(--color-accent))}
+.citacao figcaption{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:15px;font-weight:800;color:rgb(var(--color-foreground-muted))}
+.citacao img,.assina img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:top;background:rgb(var(--color-primary) / .5)}
+
+/* S5 três peças */
+.pecas{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:14px;margin-top:44px;align-items:stretch}
+.liga{align-self:center;font-size:28px;font-weight:900;color:rgb(var(--color-accent))}
+.peca{display:flex;flex-direction:column;gap:12px;padding:26px;border-radius:20px;border:1px solid rgb(var(--color-border-emphasis));background:rgb(var(--color-surface-raised) / .85)}
+.peca.agente{border-color:rgb(var(--color-primary-border));box-shadow:0 30px 70px -30px rgb(var(--color-primary) / .7);margin:-14px 0}
+.peca .tag{align-self:flex-start;padding:7px 14px;border-radius:30px;font-size:12px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;background:rgb(var(--color-primary));color:rgb(var(--color-primary-fg))}
+.peca.agente .tag{background:rgb(var(--color-accent))}
+.peca h3{font-size:24px;font-weight:900;letter-spacing:-.03em;line-height:1.1}
+.peca p{font-size:16px;line-height:1.5;color:rgb(var(--color-foreground-muted))}
+.mock{margin-top:auto;display:flex;flex-direction:column;gap:4px;padding:14px;border-radius:12px;font-family:var(--font-mono);font-size:13px;line-height:1.5;background:rgb(var(--color-surface-sunken));border:1px solid rgb(var(--color-border))}
+.mock i{font-style:normal;color:rgb(var(--color-foreground-muted))}.mock i:first-child{color:rgb(var(--color-primary-emphasis));font-weight:700}
+
+/* S6 sonho */
+.sonho{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
+.sonho-tit{position:sticky;top:90px}
+.horas{list-style:none;display:flex;flex-direction:column}
+.horas li{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:26px 0;border-top:1px solid rgb(var(--color-foreground) / .12)}
+.horas b{font-size:48px;font-weight:900;letter-spacing:-.05em;line-height:.9;color:rgb(var(--color-accent))}
+.horas p{font-size:21px;line-height:1.45;font-weight:500}
+
+/* S7 prova */
+.brain-real{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:center}
+.br-img{margin-right:-6%}
+.br-img img{width:100%;height:auto;display:block;filter:drop-shadow(0 0 40px rgb(var(--color-primary) / .45))}
+.br-num{list-style:none;display:flex;gap:30px;margin-top:28px}
+.br-num b{display:block;font-size:clamp(34px,3.8vw,50px);font-weight:900;letter-spacing:-.05em;line-height:.9;color:rgb(var(--color-accent));font-variant-numeric:tabular-nums}
+.br-num span{font-size:14px;color:rgb(var(--color-foreground-subtle))}
+.mini-l{margin-top:22px;font-size:16px;line-height:1.5;font-weight:700;color:rgb(var(--color-primary-emphasis));max-width:520px}
+.noite{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center;margin-top:90px;padding:48px;border-radius:26px;background:rgb(var(--color-surface-sunken) / .9);border:1px solid rgb(var(--color-border-emphasis))}
+.noite-n b{display:block;font-size:clamp(110px,14vw,190px);font-weight:900;letter-spacing:-.08em;line-height:.85;margin-top:14px;background:linear-gradient(90deg,rgb(var(--color-primary-emphasis)),rgb(var(--color-accent)));-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.noite-n span{font-size:16px;font-weight:700}.noite-n a{color:rgb(var(--color-primary-emphasis))}
+.noite-txt .h2{margin-top:0}
+.passos{list-style:none;display:flex;flex-direction:column;gap:14px;margin-top:24px}
+.passos li{display:grid;grid-template-columns:120px 1fr;gap:16px;font-size:17px;line-height:1.45}
+.passos span{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:rgb(var(--color-accent));padding-top:4px}
+.deps-bloco{margin-top:100px}
+
+/* S8 programa */
+.prog{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:18px;margin-top:44px;align-items:stretch}
+.prog article{position:relative;display:flex;flex-direction:column;gap:12px;padding:30px 26px;border-radius:20px;background:rgb(var(--color-surface-raised) / .85);border:1px solid rgb(var(--color-border-emphasis))}
+.prog h3{font-size:24px;font-weight:900;letter-spacing:-.03em;line-height:1.1}
+.prog p{font-size:16px;line-height:1.5;color:rgb(var(--color-foreground-muted))}
+.prog .p-dia1{background:radial-gradient(80% 80% at 100% 0%,rgb(var(--color-primary) / .65),transparent 70%),rgb(var(--color-surface-raised));border-color:rgb(var(--color-primary-border));padding-top:40px}
+.prog .p-dia1 h3{font-size:30px;max-width:80%}
+.prog .p-dia1 .etq{color:rgb(var(--color-accent));max-width:70%}
+.prog .p-abril{border-color:rgb(var(--color-accent) / .6)}
+.selo-dia{position:absolute;right:-14px;top:-26px;display:flex;flex-direction:column;align-items:center;justify-content:center;width:120px;height:120px;border-radius:50%;background:rgb(var(--color-accent));color:rgb(var(--color-primary-fg));transform:rotate(-8deg);box-shadow:0 20px 40px -14px rgb(var(--color-accent) / .8)}
+.selo-dia b{font-size:56px;font-weight:900;line-height:.8;letter-spacing:-.06em}.selo-dia span{font-size:14px;font-weight:800}
+.vistos{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:6px}
+.vistos li{position:relative;padding-left:26px;font-size:15px;line-height:1.45}
+.vistos li::before{content:'✓';position:absolute;left:0;font-weight:900;color:rgb(var(--color-success))}
+.trilha{margin-top:56px}
+.trilha ol{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);margin-top:20px;position:relative}
+.trilha ol::before{content:'';position:absolute;left:0;right:0;top:9px;height:2px;background:linear-gradient(90deg,rgb(var(--color-border-emphasis)),rgb(var(--color-primary)),rgb(var(--color-accent)))}
+.trilha li{position:relative;padding:32px 14px 0 0}
+.trilha li::before{content:'';position:absolute;left:0;top:2px;width:16px;height:16px;border-radius:50%;background:rgb(var(--color-surface-raised));border:2px solid rgb(var(--color-primary-emphasis))}
+.trilha li.topo-d::before{background:rgb(var(--color-accent));border-color:rgb(var(--color-accent));box-shadow:0 0 0 6px rgb(var(--color-accent) / .25)}
+.trilha b{display:block;font-size:16px;font-weight:900;letter-spacing:-.02em}
+.trilha span{display:block;font-size:14px;line-height:1.4;color:rgb(var(--color-foreground-subtle));margin-top:6px}
+.trilha .sub{font-size:16px}
+.turma-l{display:flex;align-items:center;gap:30px;margin-top:50px}
+.turma-l b{font-size:clamp(100px,12vw,160px);font-weight:900;letter-spacing:-.08em;line-height:.8;color:transparent;-webkit-text-stroke:2px rgb(var(--color-accent))}
+.turma-l p{font-size:20px;line-height:1.45;font-weight:700;max-width:620px}
+
+/* S9 quem conduz */
+.pessoas{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px;align-items:start}
+.pessoa{display:flex;align-items:flex-end;overflow:hidden;border-radius:22px;background:rgb(var(--color-surface-raised) / .9);border:1px solid rgb(var(--color-border-emphasis));min-height:400px}
+.pessoa img{width:46%;height:420px;object-fit:cover;object-position:top center;align-self:flex-end;background:radial-gradient(70% 60% at 50% 40%,rgb(var(--color-primary) / .55),transparent 75%)}
+.pessoa div{flex:1;align-self:center;padding:26px 26px 26px 6px;display:flex;flex-direction:column;gap:10px}
+.pessoa h3{font-size:28px;font-weight:900;letter-spacing:-.03em;line-height:1.05}
+.pessoa span{font-size:14px;font-weight:800;color:rgb(var(--color-accent))}
+.pessoa p{font-size:15px;line-height:1.5;color:rgb(var(--color-foreground-muted))}
+
+/* S10 para quem */
+.pq{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;margin-top:36px}
+.checks,.xis{list-style:none;display:flex;flex-direction:column;gap:14px;margin-top:16px}
+.checks li,.xis li{position:relative;padding-left:32px;font-size:19px;line-height:1.45}
+.checks li::before{content:'✓';position:absolute;left:0;font-weight:900;color:rgb(var(--color-accent))}
+.nao{padding:6px 26px 26px;border-radius:18px;border:1px dashed rgb(var(--color-foreground) / .2)}
+.xis li{color:rgb(var(--color-foreground-subtle));font-size:17px}
+.xis li::before{content:'×';position:absolute;left:0;font-weight:900;color:rgb(var(--color-danger))}
+
+/* S11 oferta */
+.oferta{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;margin-top:40px;align-items:start}
+.vistos.grande{gap:0}
+.vistos.grande li{padding:18px 0 18px 34px;border-top:1px solid rgb(var(--color-foreground) / .12);font-size:15px;color:rgb(var(--color-foreground-muted))}
+.vistos.grande li::before{top:18px;font-size:18px}
+.vistos.grande b{display:block;font-size:20px;font-weight:900;letter-spacing:-.02em;color:rgb(var(--color-foreground));margin-bottom:4px}
+.brinde-box{margin-top:22px;padding:22px 24px 6px;border-radius:18px;background:rgb(var(--color-primary-soft) / .8);border:1px solid rgb(var(--color-primary-border))}
+.etq-r{display:inline-block;padding:7px 14px;border-radius:30px;font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;background:rgb(var(--color-accent));color:rgb(var(--color-primary-fg));margin-bottom:6px}
+.brinde-box .vistos.grande li:first-child{border-top:0}
+.preco-card{position:sticky;top:20px;display:flex;flex-direction:column;padding:34px 30px;border-radius:24px;color:rgb(var(--color-primary-fg));background:linear-gradient(160deg,rgb(var(--color-primary)),rgb(var(--color-primary-emphasis) / .55) 70%,rgb(var(--color-accent) / .7));box-shadow:0 40px 90px -30px rgb(var(--color-primary) / .9)}
+.preco-card .olho{color:rgb(var(--color-primary-fg) / .8)}
+.risc{margin-top:16px;font-size:30px;font-weight:800;color:rgb(var(--color-primary-fg) / .6);text-decoration-thickness:3px}
+.valor{font-size:clamp(70px,7.4vw,104px);font-weight:900;letter-spacing:-.06em;line-height:.9;font-variant-numeric:tabular-nums}
+.parc{font-size:18px;margin-top:14px}.parc strong{font-weight:900}
+.vagas{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;margin:22px 0}
+.preco-card .cta{background:rgb(var(--color-primary-fg));color:rgb(var(--color-primary));animation:none}
+.preco-card .mini{color:rgb(var(--color-primary-fg) / .75)}
+.preco-card .dep{color:rgb(var(--color-foreground))}
+
+/* S12 objeções */
+.obj{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.obj article{padding:28px;border-radius:18px;background:rgb(var(--color-surface-raised) / .85);border:1px solid rgb(var(--color-border-emphasis))}
+.obj q{font-size:24px;font-weight:900;letter-spacing:-.02em}
+.obj p{font-size:16px;line-height:1.55;color:rgb(var(--color-foreground-muted));margin-top:12px}
+
+/* S13 FAQ */
+.faq{margin-top:36px;max-width:860px;border-top:1px solid rgb(var(--color-foreground) / .14)}
+.faq details{border-bottom:1px solid rgb(var(--color-foreground) / .14)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-size:20px;font-weight:800;letter-spacing:-.02em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-size:26px;line-height:1;color:rgb(var(--color-accent));transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{font-size:17px;line-height:1.55;color:rgb(var(--color-foreground-muted));padding-bottom:22px;max-width:760px}
+
+/* S14 fecho */
+.final{position:relative;overflow:hidden;margin-top:140px;min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:20px;padding:80px 24px;border-radius:30px;background:radial-gradient(60% 70% at 50% 0%,rgb(var(--color-primary) / .5),transparent 70%),rgb(var(--color-surface-raised) / .7);border:1px solid rgb(var(--color-primary-border))}
+.gig-fundo{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(300px,46vw,640px);font-weight:900;letter-spacing:-.08em;line-height:.8;color:transparent;-webkit-text-stroke:2px rgb(var(--color-primary) / .35);pointer-events:none;z-index:0}
+.final>*:not(.gig-fundo){position:relative;z-index:1}
+.final h2{font-size:clamp(36px,5.2vw,72px);font-weight:900;letter-spacing:-.05em;line-height:1;max-width:980px}
+.final .sub{max-width:700px;margin-left:auto;margin-right:auto}
+.final .cta{min-width:320px}
+.assina{display:flex;align-items:center;gap:0;margin-top:14px;font-size:14px;font-weight:700;color:rgb(var(--color-foreground-muted))}
+.assina img+img{margin-left:-12px}.assina span{margin-left:12px}
+footer{margin-top:50px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgb(var(--color-foreground-faint))}
+
+/* flutuante */
+.flutua{position:fixed;left:16px;right:16px;bottom:14px;z-index:40;display:none;text-align:center;padding:16px;border-radius:14px;font-weight:900;font-size:17px;text-decoration:none;color:rgb(var(--color-primary-fg));background:linear-gradient(100deg,rgb(var(--color-primary)),rgb(var(--color-accent)));box-shadow:0 14px 40px -10px rgb(var(--color-accent) / .7);transform:translateY(140%);visibility:hidden;transition:transform .35s}
+.flutua.on{transform:none;visibility:visible}
+
+/* celular */
+@media (max-width:860px){
+  .pg{padding:16px 16px 30px}
+  .vivo{display:none}.topo-cta{margin-left:auto}
+  main{display:flex;flex-direction:column;gap:0;margin-top:28px}
+  .abre{display:contents}
+  .abre>.olho{order:1}h1{order:2;font-size:40px}.apoio{order:3;font-size:17px}.zap{order:4}
+  main>#formulario,main>#recebido{order:5;margin-top:26px;position:relative;top:0}
+  .fatos{order:6;grid-template-columns:1fr 1fr;row-gap:16px}.quando{order:7;font-size:14px}
+  .fatos li:nth-child(3){padding-left:0;border-left:0}
+  .fatos b{font-size:40px}
+  .caixa{padding:24px 18px}.caixa h2{font-size:28px}
+  .bloco{margin-top:96px}
+  .faixa-prova{margin-top:60px;padding:28px 20px}
+  .fp-num{grid-template-columns:1fr 1fr;row-gap:26px}
+  .dep-largo{padding:30px 0 0 44px}.dep-largo::before{font-size:70px}
+  .dores,.deps,.obj,.pessoas,.pq,.oferta,.custo,.chat-vs,.sonho,.brain-real,.noite,.prog{grid-template-columns:1fr}
+  .deps .dep:nth-child(2){margin-top:0}
+  .pecas{grid-template-columns:1fr}.liga{transform:rotate(90deg);justify-self:center}.peca.agente{margin:0}
+  .sonho{gap:20px}.sonho-tit{position:static}
+  .horas li{grid-template-columns:72px 1fr;gap:12px;padding:20px 0}.horas b{font-size:34px}.horas p{font-size:17px}
+  .br-img{margin-right:0;order:-1}.br-num{gap:20px}
+  .noite{padding:28px 20px;gap:20px;margin-top:60px}
+  .passos li{grid-template-columns:1fr;gap:4px}
+  .prog .p-dia1 h3{font-size:26px;max-width:none}.prog .p-dia1 .etq{max-width:62%}
+  .selo-dia{width:96px;height:96px;right:-6px;top:-20px}.selo-dia b{font-size:44px}
+  .trilha ol{grid-template-columns:1fr;gap:16px}.trilha ol::before{left:7px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(180deg,rgb(var(--color-border-emphasis)),rgb(var(--color-primary)),rgb(var(--color-accent)))}
+  .trilha li{padding:0 0 0 32px}.trilha li::before{top:2px}
+  .turma-l{flex-direction:column;align-items:flex-start;gap:10px}.turma-l p{font-size:18px}
+  .pessoa{min-height:0}.pessoa img{width:40%;height:300px}.pessoa div{padding:20px 16px 20px 4px}.pessoa h3{font-size:22px}.pessoa p{font-size:14px}
+  .checks li{font-size:17px}
+  .preco-card{position:relative;top:0;padding:28px 22px}
+  .obj q{font-size:21px}
+  .final{min-height:0;padding:60px 18px;margin-top:96px}.final .cta{min-width:0;width:100%}
+  .cta{width:100%}.cta.centro{width:100%}
+  .flutua{display:block}
+  footer{margin-bottom:70px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.zap-txt{opacity:1}.digita{display:none}}
+
+/* v4: parecer do Astra */
+.faixa-prova .dep-largo{margin-top:22px;border-top:0;padding-top:20px}
+.faixa-prova .dep-largo::before{top:8px}
+.faixa-prova .deps{margin-top:26px}
+.nota-dep{margin-top:22px;font-size:13px;color:rgb(var(--color-foreground-faint))}
+.conta{margin-top:22px;padding:22px 24px;border-radius:18px;border:1px dashed rgb(var(--color-accent) / .5)}
+.conta .sub-l{margin-top:0;color:rgb(var(--color-accent))}
+.conta p{font-size:16px;line-height:1.55;color:rgb(var(--color-foreground-muted));margin-top:10px}
+.conta b{color:rgb(var(--color-foreground))}
+details.trilha{margin-top:40px;padding:20px 24px;border-radius:16px;border:1px solid rgb(var(--color-border-emphasis))}
+details.trilha summary{cursor:pointer;list-style:none;font-size:16px;font-weight:800;color:rgb(var(--color-primary-emphasis))}
+details.trilha summary::-webkit-details-marker{display:none}
+details.trilha summary::after{content:' +';color:rgb(var(--color-accent))}
+details.trilha[open] summary::after{content:' ×'}
+#objecoes .faq{margin-top:56px}
+@media (max-width:860px){
+  .fatos{order:5;margin-top:26px}.quando{order:6}
+  main>#formulario,main>#recebido{order:7}
+  .pessoa{flex-direction:column;align-items:stretch}
+  .pessoa img{width:100%;height:320px;object-position:center 15%}
+  .pessoa div{padding:18px 18px 22px}
+  .br-img{order:0;margin-top:24px}
+  .luz,.grafo{animation:none}.grafo{opacity:.25}
+  .gig-fundo{display:none}
+  .flutua{bottom:10px;padding:14px;font-size:16px}
+  .deps .dep:nth-child(2){margin-top:0}
+}
+form button{font-size:17px;padding:17px 18px}
+@media (max-width:860px){.cta,form button{font-size:16px;padding:16px 12px}}
+
+.valor{display:flex;align-items:baseline;gap:14px;margin-top:6px}.valor small{font-size:.34em;font-weight:800;letter-spacing:-.02em;color:rgb(var(--color-primary-fg) / .85)}
+.parc{font-size:20px}
+
+/* ícones e celular */
+.fatos .ico-f{display:block;width:22px;height:22px;color:rgb(var(--color-primary-emphasis));margin-bottom:10px}
+.tema{display:flex;align-items:center;gap:10px}
+.ico-t{width:30px;height:30px;padding:6px;border-radius:9px;background:rgb(var(--color-accent) / .14);color:rgb(var(--color-accent));flex-shrink:0}
+.ico-g{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:rgb(var(--color-primary) / .2);border:1px solid rgb(var(--color-primary-border));color:rgb(var(--color-primary-emphasis))}
+.ico-g svg{width:26px;height:26px}
+.peca.agente .ico-g{background:rgb(var(--color-accent) / .16);border-color:rgb(var(--color-accent) / .5);color:rgb(var(--color-accent))}
+.vistos.grande li.li-ico{padding-left:52px}
+.vistos.grande li.li-ico::before{content:none}
+.ico-l{position:absolute;left:0;top:18px;width:36px;height:36px;padding:8px;border-radius:10px;background:rgb(var(--color-primary) / .18);color:rgb(var(--color-primary-emphasis))}
+.brinde-box .ico-l{background:rgb(var(--color-accent) / .16);color:rgb(var(--color-accent))}
+.ico-o{display:block;width:40px;height:40px;padding:9px;border-radius:12px;margin-bottom:14px;background:rgb(var(--color-primary) / .18);color:rgb(var(--color-primary-emphasis))}
+.fone{margin-top:34px;max-width:340px;border-radius:34px;padding:12px;background:rgb(var(--color-surface-sunken));border:1px solid rgb(var(--color-border-emphasis));box-shadow:0 40px 80px -30px rgb(var(--color-primary) / .6)}
+.fone-topo{display:flex;align-items:center;gap:10px;padding:10px 12px 12px;border-bottom:1px solid rgb(var(--color-foreground) / .1)}
+.fone-topo i{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,rgb(var(--color-primary)),rgb(var(--color-accent)))}
+.fone-topo span{display:flex;flex-direction:column;font-size:14px}.fone-topo small{font-size:11px;color:rgb(var(--color-success))}
+.fone-msgs{display:flex;flex-direction:column;gap:10px;padding:14px 6px 8px}
+.fone .m{display:flex;flex-direction:column;max-width:88%;padding:10px 12px 6px;border-radius:4px 14px 14px 14px;font-size:13.5px;line-height:1.4;background:rgb(var(--color-surface-raised));border:1px solid rgb(var(--color-border))}
+.fone .m small{align-self:flex-end;font-size:10px;color:rgb(var(--color-foreground-faint));margin-top:4px}
+.fone .m small b{color:rgb(var(--color-secondary))}
+.fone .m.eu{align-self:flex-end;border-radius:14px 4px 14px 14px;background:rgb(var(--color-primary));border-color:transparent;color:rgb(var(--color-primary-fg))}
+.fone .m.eu small{color:rgb(var(--color-primary-fg) / .7)}
+.obj article{position:relative}
+@media (max-width:860px){.fone{max-width:none;margin-top:24px}.vistos.grande li.li-ico{padding-left:48px}}
+
+/* imagens reais */
+.fp-topo{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:center}
+.print-part{display:flex;flex-direction:column;gap:14px}
+.print-moldura{border-radius:30px;padding:8px;background:rgb(var(--color-surface-sunken));border:1px solid rgb(var(--color-border-emphasis));box-shadow:0 30px 70px -30px rgb(var(--color-primary) / .7);transform:rotate(2deg)}
+.print-moldura img{display:block;width:100%;height:auto;border-radius:22px}
+.print-part figcaption{font-size:13px;line-height:1.45;color:rgb(var(--color-foreground-subtle))}
+.print-part figcaption b{display:block;font-size:17px;color:rgb(var(--color-foreground));margin-bottom:4px}
+.foto-espaco{margin:-40px -26px 4px;position:relative}
+.foto-espaco img{display:block;width:100%;height:220px;object-fit:cover;object-position:center 60%;border-radius:20px 20px 0 0}
+.foto-espaco figcaption{position:absolute;left:14px;bottom:10px;font-size:12px;font-weight:700;padding:5px 10px;border-radius:20px;background:rgb(0 0 0 / .6);color:#fff}
+.prog .p-dia1 .selo-dia{z-index:2}
+@media (max-width:860px){.fp-topo{grid-template-columns:1fr;gap:28px}.print-part{max-width:300px;margin:0 auto}.foto-espaco{margin:-40px -26px 4px}.foto-espaco img{height:180px}}
+
+.galeria{display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:14px;margin-top:22px}
+.galeria figure{position:relative;margin:0;overflow:hidden;border-radius:18px;border:1px solid rgb(var(--color-border-emphasis))}
+.galeria img{display:block;width:100%;height:300px;object-fit:cover}
+.galeria .g1 img{object-position:center 30%}.galeria .g2 img{object-position:center 25%}
+.galeria figcaption,.palco figcaption{position:absolute;left:12px;bottom:10px;font-size:12px;font-weight:700;padding:5px 10px;border-radius:20px;background:rgb(0 0 0 / .6);color:#fff}
+.palco{position:relative;margin:22px 0 0;overflow:hidden;border-radius:22px;border:1px solid rgb(var(--color-border-emphasis))}
+.palco img{display:block;width:100%;height:auto;aspect-ratio:16/7;object-fit:cover;object-position:center 45%}
+@media (max-width:860px){.galeria{grid-template-columns:1fr 1fr}.galeria .g3{grid-column:1/-1}.galeria img{height:220px}.palco img{height:240px}}
+
+/* mural do que a galera fez */
+.mural{list-style:none;margin:28px 0 0;padding:0;columns:4 240px;column-gap:14px}
+.fz{break-inside:avoid;margin:0 0 14px;padding:18px 18px 16px;border-radius:18px;background:rgb(var(--color-surface-raised,30 30 30));border:1px solid rgb(var(--color-border-emphasis));position:relative;transition:transform .25s,border-color .25s}
+.fz:hover{transform:translateY(-3px) rotate(-.4deg);border-color:rgb(var(--color-primary))}
+.fz:nth-child(3n+2){transform:rotate(.6deg)}.fz:nth-child(5n){transform:rotate(-.7deg)}
+.fz p{margin:8px 0 0;font-size:15.5px;line-height:1.45;color:rgb(var(--color-foreground))}
+.fz-tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:rgb(var(--color-primary))}
+.fz-res{display:block;margin-top:10px;font-size:13px;color:#7ee2a8}
+.fz.real{background:linear-gradient(160deg,rgb(var(--color-primary) / .22),rgb(var(--color-surface-sunken)) 70%);border-color:rgb(var(--color-primary) / .6)}
+.fz.real::after,.ponto-real{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#f472b6;box-shadow:0 0 10px #f472b6}
+.fz.real::after{position:absolute;top:16px;right:16px}
+.ponto-real{margin-right:8px;vertical-align:middle}
+.fz:nth-child(4n+1) p{font-size:17px;font-weight:600}
+@media (max-width:860px){.mural{columns:2 150px;column-gap:10px}.fz{padding:14px}.fz p{font-size:14px}.fz:nth-child(4n+1) p{font-size:15px}}
+@media (max-width:560px){.mural{columns:auto;display:grid;grid-auto-flow:column;grid-template-rows:auto auto;grid-auto-columns:78%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-20px;padding-right:20px;scrollbar-width:none}.mural::-webkit-scrollbar{display:none}.fz{margin:0;scroll-snap-align:start;transform:none!important}}
+
+</style>
+</head>
+<body>
+<div class="fundo" aria-hidden="true"><div class="luz"></div><img class="grafo" src="grafo.webp" alt=""></div>
+<div class="pg">
+  <header class="topo"><svg class="logo" viewBox="0 0 624.4 116.2" xmlns="http://www.w3.org/2000/svg" aria-label="uMode" role="img">
+  <defs>
+    <linearGradient id="LG1" gradientUnits="userSpaceOnUse" x1="57.5777" y1="112.6504" x2="57.5777" y2="7.5835"><stop offset="0" stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient>
+    <linearGradient id="LG2" gradientUnits="userSpaceOnUse" x1="1144.3041" y1="-492.217" x2="1144.3041" y2="-597.7056" gradientTransform="matrix(-1 0 0 -1 1248.4246 -485.0552)"><stop offset="0" stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient>
+    <linearGradient id="LG3" gradientUnits="userSpaceOnUse" x1="1096.2793" y1="-492.217" x2="1096.2793" y2="-597.7056" gradientTransform="matrix(-1 0 0 -1 1248.4246 -485.0552)"><stop offset="0" stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path fill="url(#LG1)" d="M58.4,112.7h-1.6C28.2,112.7,5,89.5,5,60.9V7.6h105.1v53.3C110.1,89.5,86.9,112.7,58.4,112.7z"/>
+  <path fill="url(#LG2)" d="M103.4,7.2h1.4 c28.6,0,51.9,23.2,51.9,51.9v53.6H51.6V59C51.6,30.4,74.8,7.2,103.4,7.2z"/>
+  <path fill="url(#LG3)" d="M151.5,7.2h1.4 c28.6,0,51.9,23.2,51.9,51.9v53.6H99.6V59C99.6,30.4,122.8,7.2,151.5,7.2z"/>
+  <path fill="currentColor" d="M293.5,95l-0.1-12.5h-0.3c-4.4,8.9-12.7,13.8-24.2,13.8c-16.3,0-26.3-10.5-26.3-27.7V33.2h6.8v34.8 c0,13.9,7.8,22.3,20.7,22.3c13.8,0,22.6-9.8,22.6-25.5V33.2h6.8V95H293.5z"/>
+  <path fill="currentColor" d="M409.6,59v36h-6.8V59.6c0-14.1-6.2-21.6-18.3-21.6c-12.9,0-20,8.8-20,24.8V95h-6.8V59.6 c0-14.1-6.4-21.6-18.3-21.6c-12.9,0-19.9,8.8-19.9,24.6V95h-6.8V33.2h6l0.1,10.9h0.3c3.8-7.8,11.3-12.2,21.6-12.2 c10.8,0,18.2,5.2,21.5,14.6h0.3c3.7-9.6,11.3-14.6,23.2-14.6C401.2,31.8,409.6,41.5,409.6,59z"/>
+  <path fill="currentColor" d="M482.1,64.1c0,19-13.5,32.3-32.7,32.3c-19,0-32.5-13.3-32.5-32.3c0-18.8,13.5-32.3,32.5-32.3 C468.5,31.8,482.1,45.2,482.1,64.1z M423.8,64.1c0,15.4,10.8,26.1,25.6,26.1c15,0,25.8-10.8,25.8-26.1s-10.8-26.2-25.8-26.2 C434.6,37.9,423.8,48.7,423.8,64.1z"/>
+  <path fill="currentColor" d="M545.7,95l-0.1-12.7h-0.3c-4.9,8.8-14.3,14.1-26.7,14.1c-18.5,0-31.7-13.4-31.7-32.3s13.3-32.3,31.7-32.3 c11.9,0,21.1,5,26,13.1h0.3V2.1h6.8V95H545.7z M545.3,64.1c0-15.4-10.8-26.2-25.9-26.2c-14.9,0-25.6,10.8-25.6,26.2 s10.8,26.1,25.6,26.1C534.5,90.2,545.3,79.5,545.3,64.1z"/>
+  <path fill="currentColor" d="M567.6,65.8c0.8,15,11.7,24.4,28.5,24.4c9.6,0,17.4-3.1,23.8-9.2h0.4v7.2c-5.7,5.2-14.5,8.1-24.2,8.1 c-21.6,0-35.4-12.6-35.4-32.3c0-18.8,13.4-32.3,32.3-32.3c19.1,0,31.5,11.8,31.5,29.9v4.1H567.6z M567.6,60h50.6 c-0.8-13.3-10.6-22-25.1-22C579.2,37.9,569.3,47,567.6,60z"/>
+</svg>
+<span class="vivo"><i></i>Turma de janeiro de 2027 · São Paulo · 10 pessoas</span><a class="topo-cta" href="#formulario">Quero conversar</a></header>
+
+  <main>
+    <section class="abre">
+      <div class="olho">Trilha Líder de Contexto · uMode · começa em 23/01/2027, em São Paulo</div>
+      <h1>Em um dia, você monta <span class="grad">a memória da sua IA</span> e coloca o primeiro agente para trabalhar<em>.</em></h1>
+      <p class="apoio">Você monta com a gente, no seu computador e com os seus arquivos: o brain que guarda as suas reuniões, clientes e decisões, as primeiras skills e um agente que entrega sem você pedir. Depois, são três meses de acompanhamento para colocar a IA no seu trabalho. Para quem não programa.</p>
+      <div class="zap">
+        <span class="zap-rot">Exemplo de entrega de um agente, às 7h</span>
+        <div class="zap-bolha"><span class="digita" aria-hidden="true"><i></i><i></i><i></i></span><span class="zap-txt">Li 42 e-mails e 9 reuniões. Três pedem resposta sua hoje; mandei a semana no seu WhatsApp.</span><small>07:00 <b>✓✓</b></small></div>
+      </div>
+      <ul class="fatos">
+        <li><svg class="ico-f" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><b>1</b><span>dia de imersão presencial em São Paulo</span></li>
+        <li><svg class="ico-f" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 8-6 4 6 4V8Z"/><rect width="14" height="12" x="2" y="6" rx="2"/></svg><b>11</b><span>encontros online de 2 horas</span></li>
+        <li><svg class="ico-f" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg><b>3</b><span>meses de acompanhamento</span></li>
+        <li><svg class="ico-f" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><b>10</b><span>pessoas na turma</span></li>
+      </ul>
+      <p class="quando"><i></i>Começa no sábado, 23 de janeiro de 2027, com a imersão presencial em São Paulo</p>
+    </section>
+
+    <section class="caixa" id="formulario">
+      <div class="olho rosa">Para entrar na turma</div>
+      <h2>Converse com a equipe da uMode</h2>
+      <p class="caixa-apoio">Deixe o seu contato. A equipe chama você no WhatsApp para conversar sobre o programa e a sua participação.</p>
+      <form id="cadastro" novalidate>
+        <label><span>Nome</span><input name="name" autocomplete="name" required></label>
+        <label><span>WhatsApp, com DDD</span><input name="phone" inputmode="tel" autocomplete="tel" placeholder="(11) 99999-9999" required></label>
+        <label><span>E-mail</span><input name="email" type="email" autocomplete="email" required></label>
+        <input class="isca" name="site_confirma" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="ok"><input type="checkbox" name="consentimento" checked required>Autorizo a uMode a falar comigo sobre a turma.</label>
+        <div class="erro" id="erro" role="alert"></div>
+        <button id="enviar" type="submit"><span>Quero conversar sobre a turma</span><span class="seta" aria-hidden="true">→</span></button>
+        <p class="mini">Leva 20 segundos. São 10 pessoas por turma.</p>
+      </form>
+    </section>
+
+    <section class="caixa recebido" id="recebido" role="status">
+      <div class="olho rosa">Contato recebido</div>
+      <h2>Recebemos o seu contato, <span class="roxo" id="primeiro">obrigado</span>.</h2>
+      <p class="sub">A equipe da uMode vai chamar você no WhatsApp para conversar sobre a turma de janeiro.</p>
+    </section>
+  </main>
+
+  <section class="faixa-prova rv">
+    <div class="olho">O que disseram os participantes das imersões</div>
+    <div class="fp-topo">
+    <figure class="dep dep-largo"><blockquote>Foi bem impressionante assim que ele pegou todos os contextos que eu tive de reuniões passadas. [...] E trouxe um resumo de 4 meses de reuniões e decisões [...] muito mais rápida e mais precisa do que eu faria.</blockquote><figcaption>CEO de grupo de moda masculina · um mês depois da imersão, no encontro das turmas de novembro</figcaption></figure>
+    <figure class="print-part"><div class="print-moldura"><img src="brain-participante.webp" alt="Print do celular de um participante com o brain dele aberto: um mapa de pontos ligados, agrupados em projetos, agenda, conversas, tarefas e memória" loading="lazy"></div><figcaption><b>“Na palma da mão agora.”</b>O print que um participante mandou no grupo da turma, cinco dias depois da imersão, com o brain dele aberto no celular.</figcaption></figure>
+    </div>
+    <div class="deps">
+      <figure class="dep"><blockquote>Ele juntou todas as notas em uma pasta, ele montou uma planilha quais notas estavam pendentes, de quem que eu tinha que cobrar. E aí até abriu a mensagem no WhatsApp e mandou das pessoas que estavam faltando as notas.</blockquote><figcaption>Head de Marca, joias e acessórios · organizando as notas do imposto de renda · encontro das turmas, novembro</figcaption></figure>
+      <figure class="dep"><blockquote>Me mostra o tamanho dos terrenos para eu saber que terreno está compatível com o que eu estou procurando e põe um range de metro quadrado nas duas. Ele fez em 10 minutos, cara.</blockquote><figcaption>Gerente de engenharia, multinacional de bebidas · imersão individual, dezembro</figcaption></figure>
+      <figure class="dep"><blockquote>Agora, o meu já acessa a planilha de S&amp;OP, minhas contas todas [...] e acompanha.</blockquote><figcaption>Planejamento, marca de calçados · uma semana depois da imersão, outubro</figcaption></figure>
+    </div>
+    <p class="nota-dep">Falas reais, registradas nos encontros e nos grupos das turmas. Por enquanto sem o nome, só o cargo e o evento.</p>
+  </section>
+
+  <section class="bloco rv" id="dores">
+    <div class="olho">O que a gente mais ouve de dono, sócio e gestor</div>
+    <h2 class="h2">Você já usa IA e continua fazendo tudo na mão.</h2>
+    <div class="dores">
+      <article><span class="tema"><svg class="ico-t" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Reunião</span><q>Saio da reunião e, uma semana depois, ninguém lembra o que ficou combinado.</q><q>O cliente me disse algo importante há três meses e eu não acho onde anotei.</q><p><b>Com o brain →</b> A reunião fica guardada com as decisões, os responsáveis e os prazos. Três meses depois, você pergunta e a IA responde com a data.</p></article>
+      <article><span class="tema"><svg class="ico-t" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>Vendas</span><q>Mando a proposta, esqueço de cobrar, e o cliente esfria.</q><q>Demoro para responder no WhatsApp e a venda vai para quem respondeu primeiro.</q><p><b>Com o brain →</b> Toda manhã um agente mostra quem ficou sem resposta e deixa a mensagem escrita no seu tom, para você revisar e mandar.</p></article>
+      <article><span class="tema"><svg class="ico-t" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>Tarefa repetida</span><q>Toda semana eu gasto cinco horas montando a mesma apresentação.</q><q>Toda conversa com o ChatGPT eu explico de novo quem eu sou e o que a empresa faz.</q><p><b>Com o brain →</b> A IA já conhece o seu trabalho e segue o seu padrão. A apresentação da semana sai montada, e você revisa o que importa.</p></article>
+    </div>
+    <p class="fecho-dor">As seis frases têm a mesma causa. A IA que você usa não conhece o seu trabalho e só trabalha quando você pede. A trilha resolve as duas coisas.</p>
+  </section>
+
+  <section class="bloco rv" id="como-funciona">
+    <div class="olho">Como funciona</div>
+    <h2 class="h2">São três peças: a memória, o jeito de fazer e quem faz.</h2>
+    <p class="sub">Veja as três em uma tarefa só, a reunião. Você aprende a montar cada uma, no seu computador, conversando com a IA em português.</p>
+    <div class="pecas">
+      <article class="peca"><span class="ico-g"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span><span class="tag">Brain · a memória</span><h3>Guarda a reunião</h3><p>Arquivos de texto com quem você é, os seus clientes, as reuniões e as decisões. Ficam no seu computador e são seus.</p><div class="mock"><i>Reunião de terça com o fornecedor</i><i>· decidido: entrega em 15 dias</i><i>· pendente: tabela de preço nova</i><i>· responsável: compras, até sexta</i></div></article>
+      <span class="liga" aria-hidden="true">→</span>
+      <article class="peca"><span class="ico-g"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg></span><span class="tag">Skill · o jeito de fazer</span><h3>Ensina como fazer a ata</h3><p>Você explica uma vez como a tarefa sai bem feita. Daí em diante a IA segue o seu padrão, e você revisa o que importa.</p><div class="mock"><i>Como fazer a ata</i><i>· decisões, responsáveis e prazos</i><i>· no tom do time</i><i>· manda no grupo no fim da reunião</i></div></article>
+      <span class="liga" aria-hidden="true">→</span>
+      <article class="peca agente"><span class="ico-g"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg></span><span class="tag">Agente · quem faz</span><h3>Cobra sozinho, no horário</h3><p>O agente lê o brain, usa a skill e entrega sem você pedir. Às 7h, de madrugada, ou quando chega um e-mail.</p><div class="mock log"><i>Sexta, 7h</i><i>· a tabela de preço venceu hoje</i><i>· mensagem de cobrança pronta</i><i class="ok-v">✓ enviada para você revisar</i></div></article>
+    </div>
+    <p class="fecho-centro">Sem o brain, a IA responde como quem acabou de chegar. Com o brain, ela responde como quem trabalha com você há anos.</p>
+  </section>
+
+  <section class="bloco rv" id="sonho">
+    <div class="sonho">
+      <div class="sonho-tit">
+        <div class="olho">Exemplo de rotina, três meses depois</div>
+        <h2 class="h2 big">Uma terça-feira com o brain trabalhando.</h2>
+        <div class="fone" aria-hidden="true">
+          <div class="fone-topo"><i></i><span><b>Seu agente</b><small>online</small></span></div>
+          <div class="fone-msgs">
+            <p class="m"><span>Bom dia. Hoje: 3 coisas pedem resposta sua, 2 propostas sem retorno e a reunião das 9h com o fornecedor.</span><small>07:00</small></p>
+            <p class="m"><span>Ata da reunião no grupo do time: 4 decisões, 3 responsáveis, prazos até sexta.</span><small>10:12</small></p>
+            <p class="m"><span>A proposta da semana passada está sem resposta. Deixei a mensagem de cobrança pronta para você revisar.</span><small>11:00</small></p>
+            <p class="m eu"><span>Pode mandar.</span><small>11:03 <b>✓✓</b></small></p>
+          </div>
+        </div>
+      </div>
+      <ol class="horas">
+        <li><b>7h</b><p>O resumo do dia está no seu WhatsApp, com as três coisas que pedem resposta sua.</p></li>
+        <li><b>9h</b><p>Você entra na reunião sabendo o que foi combinado na anterior. No fim, a ata já está no grupo do time.</p></li>
+        <li><b>11h</b><p>A proposta sem resposta aparece na sua frente, com a cobrança escrita no seu tom. Você lê e manda.</p></li>
+        <li><b>18h</b><p>Você fecha o computador. Amanhã às 7h tem resumo de novo.</p></li>
+      </ol>
+    </div>
+    <p class="fecho-dor centro">Você deixa de carregar a empresa na cabeça, e o seu tempo volta para vender e decidir.</p>
+    <a class="cta centro" href="#formulario">Quero conversar sobre a turma <span aria-hidden="true">→</span></a>
+  </section>
+
+  <section class="bloco rv" id="feitos">
+    <div class="olho">O que a galera já colocou para trabalhar</div>
+    <h2 class="h2">Do grupo do condomínio à planilha de S&amp;OP: se você faz toda semana, vira agente.</h2>
+    <ul class="mural">
+      <li class="fz"><span class="fz-tag">Casa</span><p>Lê o grupo do condomínio inteiro e só chama quando o assunto é a vaga de garagem dele.</p><b class="fz-res">120 mensagens por dia viraram 1 aviso por semana</b></li>
+      <li class="fz real"><span class="fz-tag">Imposto de renda</span><p>Juntou as notas em uma pasta, montou a planilha das pendentes e mandou WhatsApp para quem faltava mandar.</p></li>
+      <li class="fz"><span class="fz-tag">Reunião</span><p>Antes de cada reunião, um dossiê da pessoa: a última conversa, o que ela prometeu e o que ficou para trás.</p><b class="fz-res">chega na reunião sabendo mais do que o outro lado</b></li>
+      <li class="fz"><span class="fz-tag">Família</span><p>Organizou a festa de 5 anos da filha: lista de convidados, confirmação pelo WhatsApp e a planilha de custos.</p></li>
+      <li class="fz real"><span class="fz-tag">Imóveis</span><p>Compara o tamanho dos terrenos com o que ele procura e devolve a faixa de metro quadrado nas duas regiões.</p><b class="fz-res">10 minutos, no lugar de uma tarde</b></li>
+      <li class="fz"><span class="fz-tag">Cartão</span><p>Confere a fatura todo mês e acha assinatura esquecida.</p><b class="fz-res">três canceladas no primeiro mês</b></li>
+      <li class="fz real"><span class="fz-tag">Planejamento</span><p>O agente acessa a planilha de S&OP e as contas e acompanha sozinho o que saiu do plano.</p></li>
+      <li class="fz"><span class="fz-tag">Sócio</span><p>Ouve o áudio de 6 minutos do sócio e devolve em três linhas, com a decisão que ele pediu.</p></li>
+      <li class="fz"><span class="fz-tag">Fornecedor</span><p>Toda segunda cobra o prazo de entrega de cada fornecedor, no tom dele, e marca na planilha quem respondeu.</p></li>
+      <li class="fz real"><span class="fz-tag">Memória</span><p>Puxou quatro meses de reuniões e decisões em um resumo, mais rápido e mais preciso do que ele faria.</p></li>
+      <li class="fz"><span class="fz-tag">Concorrência</span><p>Olha o preço dos 30 produtos do concorrente toda manhã e avisa só quando algum baixou.</p></li>
+      <li class="fz"><span class="fz-tag">Contratação</span><p>Lê os 140 currículos da vaga e devolve os 8 que passam na régua que ele escreveu uma vez.</p></li>
+      <li class="fz"><span class="fz-tag">Coleção</span><p>Transformou 200 prints salvos no celular em um briefing de coleção com cores, tecidos e referências.</p></li>
+      <li class="fz"><span class="fz-tag">Aluguel</span><p>Leu o contrato e avisa 60 dias antes do reajuste, com o índice do mês já calculado.</p></li>
+      <li class="fz"><span class="fz-tag">Cozinha</span><p>Foto da geladeira no domingo vira cardápio da semana e lista do mercado.</p></li>
+      <li class="fz real"><span class="fz-tag">Bolso</span><p>O brain inteiro no celular, aberto no grupo da turma cinco dias depois da imersão.</p><b class="fz-res">“Na palma da mão agora.”</b></li>
+    </ul>
+    <p class="nota-dep"><span class="ponto-real"></span>Os marcados saíram das turmas e das imersões. Os outros são exemplos do que dá para montar com o mesmo método, no primeiro mês.</p>
+  </section>
+
+  <section class="bloco rv" id="programa">
+    <div class="olho">O programa</div>
+    <h2 class="h2">Você sai do primeiro dia com o brain funcionando e tem três meses para colocar os agentes no seu trabalho.</h2>
+    <div class="prog">
+      <article class="p-dia1">
+        <div class="selo-dia"><b>1</b><span>dia</span></div>
+        <figure class="foto-espaco"><img src="imersao-computador.webp" alt="Participantes montando o brain no computador durante a imersão de outubro" loading="lazy"><figcaption>Montando o brain no computador, na imersão de outubro</figcaption></figure>
+        <span class="etq">Dia 1 · presencial em São Paulo · sábado, 23 de janeiro de 2027</span>
+        <h3>Você chega com o seu trabalho e sai com ele dentro da IA</h3>
+        <p>De manhã, como a IA funciona e por que ela erra. À tarde, a gente monta com você, no seu computador e com os seus arquivos.</p>
+        <span class="sub-l">No fim do dia você tem</span>
+        <ul class="vistos"><li>O seu brain montado, com o seu trabalho dentro, ligado ao e-mail, à agenda e aos arquivos</li><li>As primeiras skills, das tarefas que você faz toda semana</li><li>Um agente trabalhando sozinho, como o resumo do dia às 7h no WhatsApp</li><li>O básico para continuar sozinho no domingo</li></ul>
+      </article>
+      <article>
+        <span class="etq">Semanas 1 a 11 · online · quartas, das 18h às 20h</span>
+        <h3>Onze encontros de 2 horas</h3>
+        <p>Na primeira hora, aula e demonstração. Na segunda, a turma trabalha nos projetos dos participantes, com a gente do lado. Entre um encontro e outro, a dúvida vai no grupo da turma no WhatsApp.</p>
+        <span class="sub-l">Projetos que já saíram assim</span>
+        <ul class="vistos"><li>A ata com as tarefas, pronta no fim da reunião</li><li>O agente que responde no WhatsApp no seu tom</li><li>A apresentação da semana montada pela IA</li><li>O painel do dia às 7h</li></ul>
+      </article>
+      <article class="p-abril">
+        <span class="etq">Fim do mês 3</span>
+        <h3>O que você tem em abril</h3>
+        <ul class="vistos"><li>O seu brain montado e em uso</li><li>Skills das tarefas da sua área</li><li>Agentes trabalhando todo dia</li><li>Um projeto real entregue</li><li>O método para seguir sozinho</li></ul>
+      </article>
+    </div>
+    <div class="galeria">
+      <figure class="g1"><img src="imersao-turma.webp" alt="Participantes e equipe da uMode reunidos no fim da imersão de outubro" loading="lazy"><figcaption>A turma de outubro, em São Paulo</figcaption></figure>
+      <figure class="g2"><img src="imersao-aula.webp" alt="Instrutora da uMode apontando para a tela durante a aula da imersão" loading="lazy"><figcaption>A aula da imersão</figcaption></figure>
+      <figure class="g3"><img src="imersao-brinde.webp" alt="Participantes brindando no fim do dia da imersão, com os computadores na mesa" loading="lazy"><figcaption>O brinde no fim do dia, em outubro</figcaption></figure>
+    </div>
+    <details class="trilha">
+      <summary>A trilha tem seis degraus, do executor ao líder de contexto. Ver os seis</summary>
+      <ol>
+        <li><b>1 Executor</b><span>Faz o trabalho na mão. A maioria está aqui.</span></li>
+        <li><b>2 Operador Assistido</b><span>Usa IA todo dia e pega o erro dela.</span></li>
+        <li><b>3 Redesenhador</b><span>Refaz o próprio processo com IA.</span></li>
+        <li><b>4 Operador Amplificado</b><span>Tem agentes trabalhando com pouca supervisão.</span></li>
+        <li><b>5 Arquiteto de Resultado</b><span>Entrega o que outra área passa a usar.</span></li>
+        <li class="topo-d"><b>6 Líder de Contexto</b><span>Conduz o time com IA e com o brain da operação.</span></li>
+      </ol>
+    </details>
+    <div class="turma-l"><b>10</b><p>São dez pessoas por turma, para que o projeto de cada uma seja visto toda semana e a solução de uma sirva de atalho para a outra.</p></div>
+    <a class="cta" href="#formulario">Quero conversar sobre a turma <span aria-hidden="true">→</span></a>
+  </section>
+
+  <section class="bloco rv" id="prova">
+    <div class="brain-real">
+      <div class="br-txt">
+        <div class="olho">Quem ensina usa todo dia</div>
+        <h2 class="h2">Este é o brain do Pedro, com 5 mil notas e 60 mil ligações.</h2>
+        <p class="sub">Cada ponto é uma nota: uma reunião, um cliente, uma decisão, uma rotina. Cada linha liga uma nota a outra. A IA lê isso antes de responder, e por isso responde como quem conhece o trabalho dele.</p>
+        <ul class="br-num">
+          <li><b class="cnt" data-ate="5000">5.000</b><span>notas</span></li>
+          <li><b class="cnt" data-ate="60000">60.000</b><span>ligações entre elas</span></li>
+          <li><b class="cnt" data-ate="133">133</b><span>skills</span></li>
+        </ul>
+        <p class="mini-l">O seu começa menor, no sábado da imersão, e cresce a cada reunião, e-mail e decisão.</p>
+      </div>
+      <div class="br-img"><img src="brain-real.webp" alt="Grafo do brain do Pedro: milhares de notas ligadas umas às outras" loading="lazy"></div>
+    </div>
+
+    <div class="noite">
+      <div class="noite-n"><div class="olho">O que os agentes fazem sozinhos</div><b class="cnt" data-ate="591">591</b><span>páginas no ar · <a href="https://comparacurso.com.br" target="_blank" rel="noopener">comparacurso.com.br</a></span></div>
+      <div class="noite-txt">
+        <h2 class="h2 med">Um site de 591 páginas, feito por agentes em uma noite.</h2>
+        <ol class="passos">
+          <li><span>Noite</span><p>Pedro pediu um site comparador de cursos, em uma mensagem.</p></li>
+          <li><span>Madrugada</span><p>Os agentes pesquisaram, escreveram e publicaram enquanto ele dormia.</p></li>
+          <li><span>Resultado</span><p>Entre as páginas no ar, 184 de cursos, 150 comparativos e 150 guias.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco rv" id="quem">
+    <div class="olho">Quem conduz</div>
+    <h2 class="h2">Os dois que criaram a trilha trabalham com brain e agentes todo dia.</h2>
+    <div class="pessoas">
+      <div class="col-p">
+        <article class="pessoa"><img src="pedro.webp" alt="Pedro Mafra Mendes" loading="lazy"><div><h3>Pedro Mafra Mendes</h3><span>Ex-COO e sócio da Minimal Club e da Hoomy</span><p>Levou o grupo de R$ 10 milhões a R$ 140 milhões de faturamento por ano. Hoje é mentor e advisor de operação, e trabalha com um brain de 5 mil notas, 133 skills e dezenas de agentes. Na trilha, conduz a montagem do brain e dos agentes.</p></div></article>
+        <figure class="dep dep-mini"><blockquote>Professor, valeu demais pela ajuda com o Brain [...] já estou usando direto aqui.</blockquote><figcaption>Sócio e diretor de performance, marca de calçados · imersão de outubro</figcaption></figure>
+      </div>
+      <div class="col-p">
+        <article class="pessoa"><img src="joao.webp" alt="João Risoléo" loading="lazy"><div><h3>João Risoléo</h3><span>Fundador da uMode</span><p>Mais de 15 anos no varejo de moda. Fundou a CrossX e conduz as imersões de IA da uMode com executivos. Na trilha, conduz o método e a aplicação no negócio de cada participante.</p></div></article>
+        <figure class="dep dep-mini"><blockquote>Parabéns João e Pedro. Foi uma excelente manhã.</blockquote><figcaption>Executivo, imersão in company · outubro</figcaption></figure>
+      </div>
+    </div>
+    <figure class="palco"><img src="pedro-palco.webp" alt="Pedro Mafra Mendes palestrando no palco da AeroVarejo 2026" loading="lazy"><figcaption>Pedro no palco da AeroVarejo 2026, em Viracopos, em novembro</figcaption></figure>
+  </section>
+
+  <section class="bloco rv" id="para-quem">
+    <div class="olho">Para quem é</div>
+    <h2 class="h2">Para dono, sócio, diretor e gestor que quer o tempo de volta.</h2>
+    <div class="pq">
+      <div><span class="sub-l">É para você se</span><ul class="checks"><li>Você decide e entrega todo dia, e o operacional come a sua agenda</li><li>Você tem uma tarefa que se repete toda semana para levar para a imersão</li><li>Você já usa o ChatGPT, mas sente que tira pouco dele</li><li>Você quer agentes fazendo o trabalho repetido sem depender de programador</li></ul></div>
+      <div class="nao"><span class="sub-l">Não é para você se</span><ul class="xis"><li>Você quer aprender a programar</li><li>Você procura um curso gravado para assistir sozinho</li><li>Você não vai reservar as quartas à noite e um tempo na semana para o próprio projeto</li></ul></div>
+    </div>
+  </section>
+
+  <section class="bloco rv" id="investimento">
+    <div class="olho">A oferta da turma de janeiro</div>
+    <h2 class="h2">Tudo o que você recebe em três meses.</h2>
+    <div class="oferta">
+      <div class="inclui">
+        <ul class="vistos grande">
+          <li class="li-ico"><svg class="ico-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><b>Um dia de imersão presencial em São Paulo, no sábado 23/01</b>Você sai com o brain montado, as primeiras skills e um agente trabalhando.</li>
+          <li class="li-ico"><svg class="ico-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 8-6 4 6 4V8Z"/><rect width="14" height="12" x="2" y="6" rx="2"/></svg><b>Onze encontros online de 2 horas</b>Uma hora de aula e demonstração, uma hora da turma trabalhando nos projetos. Quartas, das 18h às 20h.</li>
+          <li class="li-ico"><svg class="ico-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg><b>Três meses de acompanhamento</b>O nosso apoio no seu projeto, até ele estar em uso no seu trabalho.</li>
+          <li class="li-ico"><svg class="ico-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><b>O grupo da turma no WhatsApp</b>Para a dúvida do dia a dia, entre um encontro e outro.</li>
+        </ul>
+        <div class="brinde-box">
+          <span class="etq-r">Brinde desta turma</span>
+          <ul class="vistos grande">
+            <li class="li-ico"><svg class="ico-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M12 8C10.5 4 7 3 6 5s1 3 6 3c5 0 7-1 6-3s-4.5-1-6 3"/></svg><b>Um ano de BrainHub grátis</b>A plataforma da uMode para usar o brain sem código, que esta turma usa e ajuda a testar.</li>
+            <li class="li-ico"><svg class="ico-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg><b>Plataforma de conteúdos</b>Para rever as aulas quando quiser.</li>
+            <li class="li-ico"><svg class="ico-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><b>Apostila teórica</b>Com exercício para cada etapa.</li>
+          </ul>
+        </div>
+        <div class="conta">
+          <span class="sub-l">Faça a conta com uma tarefa só</span>
+          <p>Se uma tarefa repetida ocupa <b>5 horas por semana</b>, são <b>260 horas no ano</b>. Se ela cair para 15 minutos, são <b>247 horas</b> de volta, ou seis semanas de trabalho. O ganho depende da tarefa e do que você montar, e é isso que a gente trabalha com você nos três meses.</p>
+        </div>
+      </div>
+      <div class="preco-card">
+        <div class="olho">Investimento</div>
+        <s class="risc">R$ 18 mil</s>
+        <b class="valor"><small>6x</small> R$ 2 mil</b>
+        <span class="parc">no cartão, ou <strong>R$ 10 mil à vista</strong></span>
+        <span class="vagas"><i></i>São 10 pessoas por turma. Quando a décima vaga fechar, a turma fecha.</span>
+        <a class="cta" href="#formulario">Quero conversar sobre a turma <span aria-hidden="true">→</span></a>
+        <span class="mini">Você deixa o contato e a equipe chama para uma conversa individual, antes de qualquer pagamento.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco rv" id="objecoes">
+    <div class="olho">Antes de decidir</div>
+    <h2 class="h2">As dúvidas que quase todo mundo traz para a conversa.</h2>
+    <div class="obj">
+      <article><svg class="ico-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg><q>Eu não sou de tecnologia.</q><p>A trilha foi feita para quem não programa. Tudo é feito conversando com a IA em português, e no sábado da imersão a gente monta junto, no seu computador.</p></article>
+      <article><svg class="ico-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><q>Eu não tenho tempo.</q><p>Os encontros são às quartas, das 18h às 20h, e a segunda hora é trabalho no seu projeto, que sai dali andando. Entre um encontro e outro, conte com algum tempo para aplicar no seu trabalho. Perdeu um encontro, a aula fica na plataforma.</p></article>
+      <article><svg class="ico-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><q>Já fiz curso de IA e continuei na mesma.</q><p>Curso de prompt ensina a perguntar melhor. Aqui você monta a memória, as skills e os agentes no seu trabalho real, e termina com um projeto entregue e em uso.</p></article>
+      <article><svg class="ico-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M16 15h2"/></svg><q>R$ 10 mil é bastante dinheiro.</q><p>Faça a conta com uma tarefa só: uma tarefa de 5 horas por semana que cai para 15 minutos devolve 247 horas no ano. Multiplique pelo valor da sua hora e compare.</p></article>
+    </div>
+    <div class="faq">
+      <details><summary>Qual é a diferença para usar o ChatGPT?</summary><p>O ChatGPT guarda alguns fatos soltos sobre você. O brain guarda o seu trabalho organizado em arquivos seus (reuniões, clientes, decisões, o seu jeito de fazer), a IA lê isso antes de responder, e os agentes entregam sem você pedir.</p></details>
+      <details><summary>Quando e onde acontece?</summary><p>A imersão presencial é no sábado, 23 de janeiro de 2027, em São Paulo (capital). O endereço você recebe na conversa individual, antes de decidir. A segunda, 25/01, é feriado do aniversário da cidade, então quem vem de fora pode emendar o fim de semana. Os onze encontros são às quartas, das 18h às 20h, online.</p></details>
+      <details><summary>Preciso saber programar? Em que nível preciso estar?</summary><p>Não precisa programar. Tudo é feito conversando com a IA em português. Quem nunca passou do chat começa do fundamento; quem já usa todo dia avança mais rápido no próprio projeto.</p></details>
+      <details><summary>O que preciso ter e quanto custa além do programa?</summary><p>Um computador, na imersão e nos encontros, e uma assinatura de IA. Qual assinatura usar e quanto ela custa, a gente passa na conversa individual, antes de você decidir.</p></details>
+      <details><summary>O que é o BrainHub e o que acontece depois do ano grátis?</summary><p>A plataforma da uMode para usar o brain sem código. Quem entra nesta turma usa grátis por um ano. As condições depois desse ano você recebe na conversa individual.</p></details>
+      <details><summary>E se eu perder um encontro?</summary><p>As aulas e os materiais ficam na plataforma de conteúdos, para rever quando quiser, e a dúvida vai no grupo da turma.</p></details>
+      <details><summary>O brain fica comigo depois?</summary><p>Fica. São arquivos de texto no seu computador, seus, sem depender de plataforma.</p></details>
+      <details><summary>Como funciona o pagamento e a entrada?</summary><p>R$ 10 mil à vista, ou 6 vezes de R$ 2 mil no cartão. Você deixa o contato no formulário, a equipe chama para uma conversa individual e, se fizer sentido para os dois lados, reserva a vaga.</p></details>
+    </div>
+  </section>
+
+  <section class="final rv">
+    <div class="gig-fundo" aria-hidden="true">10</div>
+    <div class="olho">Começa em 23/01/2027 · São Paulo · 10 pessoas</div>
+    <h2>Comece em janeiro com o seu brain e o primeiro agente trabalhando.</h2>
+    <p class="sub">Depois da imersão, são onze encontros para aplicar o que você montou às tarefas do seu trabalho. Deixe o seu contato para conversar com a equipe da uMode.</p>
+    <a class="cta" href="#formulario">Quero conversar sobre a turma <span aria-hidden="true">→</span></a>
+    <span class="mini">Quando a décima vaga fechar, a turma fecha.</span>
+    <div class="assina"><img src="joao.webp" alt=""><img src="pedro.webp" alt=""><span>João Risoléo e Pedro Mafra Mendes</span></div>
+  </section>
+
+  <footer>uMode · #AISecondPeopleFirst</footer>
+</div>
+<a class="flutua" href="#formulario">Quero conversar sobre a turma →</a>
+
+<script>(function(){
+  /* grava em crm.discovery_responses (mesma tabela dos formulários do site; o lead-watch avisa o Pedro) */
+  const SUPA='https://ofualabtygzvsgagdbmb.supabase.co/rest/v1/discovery_responses';
+  const CHAVE='sb_publishable_vSwvElECYOxm2Mdupr3xgg_rL3hOZer';
+  const FORM_ID='680f7b10-04fb-42e1-a66c-9fc7de746ae8';
+  const f=document.getElementById('cadastro'),erro=document.getElementById('erro'),botao=document.getElementById('enviar');
+  const aberto=Date.now();let mexeu=false;['input','change','pointerdown','keydown'].forEach(t=>f.addEventListener(t,()=>{mexeu=true},{passive:true}));
+  const q=new URLSearchParams(location.search);
+  /* conta a visita em crm.lp_visitas (um visitante por navegador, sem dado pessoal) */
+  try{let v=null;try{v=localStorage.getItem('lpv');if(!v){v=Math.random().toString(36).slice(2,12);localStorage.setItem('lpv',v)}}catch(_){}
+    fetch(SUPA.replace('discovery_responses','lp_visitas'),{method:'POST',keepalive:true,headers:{apikey:CHAVE,Authorization:'Bearer '+CHAVE,'Content-Type':'application/json','Content-Profile':'crm',Prefer:'return=minimal'},
+      body:JSON.stringify({lp:'umode-turma-janeiro',utm_source:(q.get('utm_source')||'').slice(0,60)||null,utm_campaign:(q.get('utm_campaign')||'').slice(0,60)||null,
+        referrer:document.referrer?document.referrer.slice(0,200):null,visitante:v})}).catch(()=>{})}catch(_){}
+  const tel=f.elements.phone;
+  tel.addEventListener('input',()=>{const d=tel.value.replace(/\D/g,'').slice(0,11);
+    tel.value=!d?'':d.length<=2?'('+d:d.length<=6?'('+d.slice(0,2)+') '+d.slice(2):d.length<=10?'('+d.slice(0,2)+') '+d.slice(2,6)+'-'+d.slice(6):'('+d.slice(0,2)+') '+d.slice(2,7)+'-'+d.slice(7)});
+  const valor=n=>{const el=f.elements[n];return el&&el.value?el.value.trim():''};
+  const falha=(m,c)=>{erro.textContent=m;erro.classList.add('on');if(c&&c.focus)c.focus()};
+  function terminou(nome){document.getElementById('primeiro').textContent=nome.split(/\s+/)[0]||'obrigado';
+    document.getElementById('formulario').style.display='none';document.getElementById('recebido').classList.add('on');document.getElementById('recebido').scrollIntoView({behavior:'smooth',block:'center'})}
+  f.addEventListener('submit',async e=>{
+    e.preventDefault();erro.classList.remove('on');
+    const nome=valor('name');
+    const suspeito=valor('site_confirma')?'isca':null;
+    const fone=tel.value.replace(/\D/g,''),email=valor('email');
+    if(nome.length<2)return falha('Falta o seu nome.',f.elements.name);
+    if(fone.length<10)return falha('Confira o WhatsApp, com DDD.',tel);
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return falha('Confira o e-mail.',f.elements.email);
+    if(!f.elements.consentimento.checked)return falha('Marque a autorização para a gente falar com você.',f.elements.consentimento);
+    const rapido=(!mexeu&&Date.now()-aberto<3000)?'rapido':null;
+    const answers={origem:'umode-turma-janeiro-aulao-01-12',ferramenta:'lp-umode-turma',name:nome,email,phone:tel.value,
+      consentimento:true,suspeito:suspeito||rapido,
+      utm_source:q.get('utm_source')||null,utm_campaign:q.get('utm_campaign')||null,de:q.get('de')||null,
+      referrer:document.referrer?document.referrer.slice(0,200):null,capturado_em:new Date().toISOString()};
+    botao.disabled=true;
+    try{
+      const r=await fetch(SUPA,{method:'POST',headers:{apikey:CHAVE,Authorization:'Bearer '+CHAVE,'Content-Type':'application/json','Content-Profile':'crm',Prefer:'return=minimal'},
+        body:JSON.stringify({form_id:FORM_ID,responder_name:nome,responder_email:email,responder_phone:tel.value,company_name:null,answers,user_agent:navigator.userAgent.slice(0,200)})});
+      if(!r.ok)throw new Error('status '+r.status);
+      terminou(nome);
+    }catch(err){falha('Não consegui registrar agora. Tente de novo em instantes.')}
+    finally{botao.disabled=false}
+  });
+})();
+
+/* contadores que sobem quando aparecem */
+(function(){const fmt=n=>Math.round(n).toLocaleString('pt-BR');
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;io.unobserve(en.target);const el=en.target,de=+(el.dataset.de||0),ate=+el.dataset.ate,t0=performance.now(),d=1300;
+const p=t=>{const k=Math.min(1,(t-t0-250)/d);const e=1-Math.pow(1-Math.max(0,k),3);el.textContent=fmt(de+(ate-de)*e);if(k<1)requestAnimationFrame(p)};requestAnimationFrame(p)}),{threshold:.5});
+document.querySelectorAll('.cnt').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)return;el.textContent=fmt(+(el.dataset.de||0));io.observe(el)});})();
+
+/* revelar e botão flutuante */
+(function(){
+  const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');rv.unobserve(e.target)}}),{threshold:.08});
+  document.querySelectorAll('.rv').forEach(el=>rv.observe(el));
+  const flut=document.querySelector('.flutua'),form=document.getElementById('formulario'),esconde=[...document.querySelectorAll('.preco-card,.final')];
+  let pend=false;
+  function quadro(){pend=false;
+    const fr=form.getBoundingClientRect(),vis=esconde.some(el=>{const r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0});
+    flut.classList.toggle('on',fr.bottom<0&&!vis&&form.style.display!=='none');
+  }
+  addEventListener('scroll',()=>{if(!pend){pend=true;requestAnimationFrame(quadro)}},{passive:true});
+  addEventListener('resize',quadro);quadro();
+})();
+</script>
+</body>
+</html>
